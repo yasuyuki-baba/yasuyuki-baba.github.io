@@ -7,7 +7,7 @@ if (context) {
   const left = width / 16;
   const right = width - left;
 
-  context.strokeStyle = "#a6ff7355";
+  context.strokeStyle = "#6aeafa55";
   context.lineWidth = 1;
   context.beginPath();
   context.moveTo(left, center);
@@ -26,9 +26,9 @@ if (context) {
     context.lineTo(x + step, y);
   }
 
-  context.strokeStyle = "#b8ff8a";
+  context.strokeStyle = "#a2f7ff";
   context.lineWidth = 3;
-  context.shadowColor = "#87ff57";
+  context.shadowColor = "#43dfff";
   context.shadowBlur = 14;
   context.stroke();
 }
