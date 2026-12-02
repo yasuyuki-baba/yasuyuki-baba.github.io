@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Software synthesizers by Yasuyuki Baba. Explore Synth1X and CheapSynth01 for Windows, macOS and Linux.">
-  <title>babab · Software synthesizers</title>
+  <meta name="description" content="Projects by Yasuyuki Baba, including the open-source synthesizers Synth1X and CheapSynth01.">
+  <title>babab · Projects</title>
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/waveform.js" defer></script>
 </head>
@@ -19,41 +19,44 @@
   <main class="wrap">
     <div class="intro">
       <div class="intro-copy">
-        <h1>Software<br>synthesizers<span>.</span></h1>
-        <p>Two open-source instruments for shaping analog sounds in your DAW or as standalone apps.</p>
+        <h1>Projects<br>by babab<span>.</span></h1>
+        <p>Open-source software by Yasuyuki Baba.</p>
       </div>
       <div class="signal" aria-hidden="true"><canvas width="720" height="420"></canvas></div>
     </div>
-    <div class="instruments">
-      <article class="instrument synth">
-        <div class="instrument-copy">
-          <p class="instrument-type">Polyphonic</p>
-          <h2><a href="synth1x/">Synth1X</a></h2>
-          <p>A polyphonic virtual analog synth with Synth1 patch loading and a searchable sound library.</p>
-          <div class="actions">
-            <a class="button primary" href="https://github.com/yasuyuki-baba/synth1x/releases/latest" aria-label="Download Synth1X">Download</a>
-            <a class="button" href="synth1x/" aria-label="Synth1X details">Details</a>
+    <section class="project-section" aria-labelledby="synthesizers-heading">
+      <h2 id="synthesizers-heading">Synthesizers</h2>
+      <div class="instruments">
+        <article class="instrument synth">
+          <div class="instrument-copy">
+            <p class="instrument-type">Polyphonic</p>
+            <h3><a href="synth1x/">Synth1X</a></h3>
+            <p>A polyphonic virtual analog synth with Synth1 patch loading and a searchable sound library.</p>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/yasuyuki-baba/synth1x/releases/latest" aria-label="Download Synth1X">Download</a>
+              <a class="button" href="synth1x/" aria-label="Synth1X details">Details</a>
+            </div>
           </div>
-        </div>
-        <figure class="instrument-image">
-          <img src="assets/synth1x.png" width="1280" height="859" alt="Synth1X editor showing the Init patch, with oscillator, filter and effect controls">
-        </figure>
-      </article>
-      <article class="instrument cheap">
-        <div class="instrument-copy">
-          <p class="instrument-type">Monophonic</p>
-          <h2><a href="cheapsynth01/">CheapSynth01</a></h2>
-          <p>A compact mono synth modeled after an early 1980s instrument, with two filter modes and an optional on-screen keyboard.</p>
-          <div class="actions">
-            <a class="button primary" href="https://github.com/yasuyuki-baba/cheapsynth01/releases/latest" aria-label="Download CheapSynth01">Download</a>
-            <a class="button" href="cheapsynth01/" aria-label="CheapSynth01 details">Details</a>
+          <figure class="instrument-image">
+            <img src="assets/synth1x.png" width="1280" height="859" alt="Synth1X editor showing the Init patch, with oscillator, filter and effect controls">
+          </figure>
+        </article>
+        <article class="instrument cheap">
+          <div class="instrument-copy">
+            <p class="instrument-type">Monophonic</p>
+            <h3><a href="cheapsynth01/">CheapSynth01</a></h3>
+            <p>A compact mono synth modeled after an early 1980s instrument, with two filter modes and an optional on-screen keyboard.</p>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/yasuyuki-baba/cheapsynth01/releases/latest" aria-label="Download CheapSynth01">Download</a>
+              <a class="button" href="cheapsynth01/" aria-label="CheapSynth01 details">Details</a>
+            </div>
           </div>
-        </div>
-        <figure class="instrument-image">
-          <img src="assets/cheapsynth01.png" width="2480" height="864" alt="CheapSynth01 panel with knobs, waveform controls and preset memory">
-        </figure>
-      </article>
-    </div>
+          <figure class="instrument-image">
+            <img src="assets/cheapsynth01.png" width="2480" height="864" alt="CheapSynth01 panel with knobs, waveform controls and preset memory">
+          </figure>
+        </article>
+      </div>
+    </section>
   </main>
   <footer class="site-footer wrap">
     <span>Yasuyuki Baba</span>
