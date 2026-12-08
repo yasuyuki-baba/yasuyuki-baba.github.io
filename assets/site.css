@@ -159,3 +159,9 @@ h1, h2, h3 { font-weight: 750; letter-spacing: -0.055em; }
 @media (max-width: 25rem) {
   .site-header { padding-block: 0.75rem; }
 }
+
+.analytics-choice { margin-block: 1.5rem; padding-block: 1rem; border-top: 1px solid var(--line); color: var(--muted); }
+.analytics-choice h2 { color: var(--ink); font-size: 1.1rem; }
+.analytics-choice p { max-width: 68ch; }
+.analytics-choice button { cursor: pointer; }
+.analytics-settings { border: 0; padding: 0; background: transparent; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }

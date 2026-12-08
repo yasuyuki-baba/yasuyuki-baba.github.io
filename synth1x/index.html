@@ -48,9 +48,20 @@
       </section>
     </div>
   </main>
+  <section class="wrap analytics-choice" id="analytics-choice" aria-labelledby="analytics-heading" hidden>
+    <h2 id="analytics-heading" tabindex="-1">Optional analytics</h2>
+    <p>With your permission, this site uses Google Analytics cookies to count page views, referring sites, and clicks on external links. Google receives this data. Declining won’t affect the site or downloads.</p>
+    <p><a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a>. You can change your choice in Analytics settings.</p>
+    <div class="actions">
+      <button class="button" type="button" id="analytics-accept">Allow analytics</button>
+      <button class="button" type="button" id="analytics-decline">Decline</button>
+    </div>
+  </section>
   <footer class="site-footer wrap">
     <a href="../">All projects</a>
     <a href="https://github.com/yasuyuki-baba/synth1x">Synth1X on GitHub</a>
+    <button class="analytics-settings" type="button" id="analytics-settings" hidden>Analytics settings</button>
   </footer>
+  <script defer src="../assets/analytics.js"></script>
 </body>
 </html>
