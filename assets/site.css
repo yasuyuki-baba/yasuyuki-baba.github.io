@@ -82,6 +82,7 @@ h1, h2, h3 { font-weight: 750; letter-spacing: -0.055em; }
   overflow: hidden;
 }
 .cheap { --stage: #c4eaf3; --stage-edge: #9acee0; }
+.lotus { --stage: #e7defd; --stage-edge: #c9b9ea; }
 .instrument-copy { flex: 1; display: flex; flex-direction: column; padding: clamp(1.25rem, 3vw, 2rem); }
 .instrument-type {
   color: var(--muted);
@@ -125,6 +126,7 @@ h1, h2, h3 { font-weight: 750; letter-spacing: -0.055em; }
 .button:hover { border-color: var(--ink); background: #edf1f7; }
 .button.primary { color: #fff; background: #683e1f; border-color: #683e1f; }
 .cheap .button.primary { background: #204f61; border-color: #204f61; }
+.lotus .button.primary { background: #50387b; border-color: #50387b; }
 .button.primary:hover { filter: brightness(1.21); }
 .site-footer { margin-top: 2.5rem; padding-block: 1.15rem; border-top: 1px solid var(--line); }
 
